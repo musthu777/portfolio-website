@@ -1,0 +1,9 @@
+# Netlify redirects file
+# This file provides redirect rules for the portfolio website
+
+# Redirect any project-related URLs to the project details page
+/projects/* /project1.html 200
+
+# Handle 404s by redirecting to home page
+/* /index.html 404
+
